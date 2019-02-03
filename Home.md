@@ -10,4 +10,6 @@
 1. Copy and paste "lb_envimet" folder in %APPDATA% dir of your machine.
 1. Restart Rhino + Grasshopper.
 
+Please, note some components need to be update to support ENVI_MET 4.4. See issue #4.
+
 
