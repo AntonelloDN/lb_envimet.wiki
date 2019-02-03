@@ -1,0 +1,13 @@
+# Getting Started With lb_envimet
+
+## Requirements
+* Rhino 5 or Rhino 6.
+* Windows operating system.
+
+## Installation Instructions
+1. Make sure that you have Ladybug (legacy version) installed.
+1. Download this entire github repository OR clone it to your system.
+1. Copy and paste "lb_envimet" folder in %APPDATA% dir of your machine.
+1. Restart Rhino + Grasshopper.
+
+
